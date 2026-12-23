@@ -1,5 +1,6 @@
 import os
 
+# Inspired-by Santal 33 formula; concentrate grams sum to exactly 20.0g.
 ENTRY = """Inspired-by Santal 33 - Kitchen Formula (20g concentrate)
 TOP: cardamom CO2 0.7g.
 HEART: methyl ionone (iris) 2.0g; alpha-ionone (violet) 0.7g; cypriol (papyrus) 0.6g.
